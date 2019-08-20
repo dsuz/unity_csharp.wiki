@@ -1,6 +1,6 @@
 # パッケージをインポートする
 
-CSharp.unitypackage をプロジェクトにインポートすると、サンプル スクリプトとそれを実行するシーンがセットアップされる。
+[CSharp.unitypackage](https://github.com/dsuz/unity_csharp/raw/master/unitypackages/CSharp.unitypackage) をプロジェクトにインポートすると、サンプル スクリプトとそれを実行するシーンがセットアップされる。
 
 シーン内の GameObject にサンプルスクリプトが追加されているので、実行したいスクリプトが追加されている GameObject を有効にしてシーンを実行すると、スクリプトが実行される。
 
