@@ -176,9 +176,7 @@ Visual Studio はコード入力中にインデントを自動的に調整して
 
 # メンバ変数 (C#)
 
-関数の外側に宣言されている変数のこと。関数内に宣言されている変数を明示的に言いたい時はローカル変数と呼ぶ。ローカル変数は関数を抜けると保持していた値は保持されなくなる（破棄される、解放される）。
-
-メンバ変数は、そのスクリプト コンポーネントが追加されている GameObject が存在している限り値を保持する。ゲームオブジェクトが破棄されるとメンバ変数に保持されていた値も破棄される。
+関数の外側に宣言されている変数のこと。フィールドともいう。関数内に宣言されている変数を明示的に言いたい時はローカル変数と呼ぶ。ローカル変数は関数を抜けると保持していた値は保持されなくなる（破棄される、解放される）。一方、メンバ変数は、そのスクリプト コンポーネントが追加されている GameObject が存在している限り値を保持する。ゲームオブジェクトが破棄されるとメンバ変数に保持されていた値も破棄される。
 
 # プロパティ (C#)
 
@@ -190,12 +188,28 @@ Visual Studio はコード入力中にインデントを自動的に調整して
 - Vector3, Vector2 型の変数のスカラー量 - Vector2.magnitude
 - 配列変数の長さ - array.Length
 
+上記の Vector2.magnitude のように、「メンバ変数に保持されている値から計算してプロパティとして取り出す」こともある。このため、「引数なし public 関数」と同じ機能を提供することがある。
+
 # アクセス修飾子 (C#)
 
-- public
-- private
+- public - 外部から呼び出すことができるようになる
+- private - 内部からのみ呼び出すことができる
 
-# SerializeField (Unity)
+public/private を指定しない場合は、private になる。
+
+# [SerializeField] (Unity)
+
+[~~] の ~~ に特定の名前を指定することで、<u>属性 (attribute)</u>を指定することができる。
+
+[SerializeField] を（private な）メンバ変数に指定することで、そのメンバ変数を Inspector から指定することができるようになる。メンバ変数に [SerializeField] を指定する以外にも、メンバ変数を public にすることでもその変数を Inspector から指定できるようになる。
+
+## 属性 (attribute) (C#)
+
+属性自体は C# の機能である。C# で使える組み込みの属性については [共通属性 (C#)](https://docs.microsoft.com/ja-jp/dotnet/csharp/programming-guide/concepts/attributes/common-attributes) に一覧がある。ただし最初はほとんど使わない。
+
+Unity で使える属性は [UnityのAttribute（属性）についてまとめてメモる。](http://tsubakit1.hateblo.jp/entry/2015/01/03/203843) に一覧があるが、こちらも必要な時に学べばよい。
+
+- 参考: [属性 - Unity チュートリアル](https://unity3d.com/jp/learn/tutorials/topics/scripting/attributes)
 
 # クラス (C#)
 
@@ -254,3 +268,7 @@ C# には名前付け規則がある。基本的なルールとして以下を�
 | Unity の寺子屋                                        | 1                          | 4      | 3                |                                                              |
 | 見てわかる Unity 2017 C# スクリプト超入門             | 5                          | 4      | 4                | Unity の C# プログラミングについては最も詳しい               |
 | 小学生がスラスラ読める すごいゲームプログラミング入門 | 1                          | 3      | 2                | 英語にふりがなが振ってあるので英語が苦手な人にはよい<br />Unity の日本語版を使っているので要注意 |
+
+# リンク
+
+- [Scripting - Unity チュートリアル](https://unity3d.com/jp/learn/tutorials/s/scripting) - 日本語字幕付き動画
