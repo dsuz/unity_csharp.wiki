@@ -60,7 +60,7 @@ Unity でよく使うものには以下がある。
 
 Unity を使っていて、最初に using を使わなければならないのは UI を操作するスクリプトを書く時である。UI の Text や Button（これらも型である）の名前はそれぞれ UnityEngine.UI.Text, UnityEngine.UI.Button であり、UnityEngine の外にある。このため、`using UnityEngine.UI;` をスクリプトの先頭部分に追加してやることになる。using を使わなくても UnityEngine.UI.Text と完全な名前を書いてやってもよいが、それはあまりやらない。
 
-UnityEngine.* というのを<u>名前空間(namespace)</u>と呼び、UnityEngine.UI 以外にもたくさんの名前空間がある。スクリプト リファレンス](https://docs.unity3d.com/ja/current/ScriptReference/index.html) を見るとそれらの一覧があるが、これらも具体的な例から少しずつ覚えていきましょう。よく使うものには以下のものがあります。
+UnityEngine.* というのを<u>名前空間(namespace)</u>と呼び、UnityEngine.UI 以外にもたくさんの名前空間がある。[スクリプト リファレンス](https://docs.unity3d.com/ja/current/ScriptReference/index.html) を見るとそれらの一覧があるが、これらも具体的な例から少しずつ覚えていきましょう。よく使うものには以下のものがあります。
 
 - UnityEngine.UI - キャラクターの移動経路を計算し、自動的に移動させたりするときに使う
 - UnityEngine.Events - 「何かをしたら、何かが起きる」ということを自分で定義して作る時に使う
@@ -212,6 +212,8 @@ Unity で使える属性は [UnityのAttribute（属性）についてまとめ�
 - 参考: [属性 - Unity チュートリアル](https://unity3d.com/jp/learn/tutorials/topics/scripting/attributes)
 
 # クラス (C#)
+
+クラスはデータの塊である。また、そのメンバ（プロパティ・関数）を通じてデータを、あるいはそのデータを処理した結果を受け取ることができる。
 
 # インスタンス (C#)
 
