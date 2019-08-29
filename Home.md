@@ -148,7 +148,16 @@ Unity と Visual Studio 等の IDE（統合開発環境、Integrated Development
 - デバッグ実行については公式のドキュメントがないので、「unity visual studio デバッグ実行」などで検索して使い方を調べること
 - Visual Studio に「Unity にアタッチ」ボタンがない場合は、Visual Studio のセットアップが正しく完了していない
   - 主な原因は Visual Studio に Unity プラグインがインストールされていない場合であり、この時は[プラグインをインストール](https://qiita.com/tenmihi/items/678808a363713c644c8c)すればよい
+  
   - Unity 2017 + Visual Studio 2019 など、Unity と Visual Studio のバージョンによってはデバッグ実行ができない組み合わせがある
+  
+  - バージョンによる使用可否は以下の通り
+  
+    - | Visual Studio/Unity | 2017 | 2018.2 | 2018.4 | 2019 |
+      | :-: |:-: |:-: |:-: | :-: |
+      | 2017                | 〇   | 〇     | 〇     | 〇   |
+      | 2019                | ×    | ×      | 〇     | 〇   |
+  
 - Unity を使っている時は、Visual Studio で「ビルド」をしないこと
   - Visual Studio ではコードを保存するだけでよい
   - コードのコンパイルはコードを更新して Unity に戻った時、自動的に行われる
